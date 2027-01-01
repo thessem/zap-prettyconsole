@@ -24,7 +24,7 @@ jobs:
         with:
           go-version: stable
       - name: Golangci
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           # Must be a build that supports the Go version "stable" resolves
           # to, or package loading panics. Keep in sync with flake.nix.
